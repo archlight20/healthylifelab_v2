@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.impeccable/
+.taste-skill/
+_unused_old_media/
+scripts/
+public/media/v2/consult-*.webp
+public/media/v2/tubes-*.webp
+*.local
+.DS_Store
